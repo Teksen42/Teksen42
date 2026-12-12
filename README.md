@@ -35,3 +35,17 @@
   <img src="https://skillicons.dev/icons?i=java,js,ts,c,cs,py,postgres,html,css&perline=9" alt="Java, JavaScript, TypeScript, C, C#, Python, PostgreSQL, HTML, CSS" /><br />
   <img src="https://skillicons.dev/icons?i=nodejs,express,react,spring,dotnet,mongodb,azure,linux,nginx,git,github,figma&perline=12" alt="Node.js, Express, React, Spring Boot, .NET, MongoDB, Azure, Linux, nginx, Git, GitHub, Figma" />
 </p>
+
+### Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Teksen42&hide_border=true&border_radius=24&background=15171C&stroke=2A2D35&ring=8FB3F5&fire=F2B27A&currStreakNum=E9EBEF&sideNums=E9EBEF&currStreakLabel=8FB3F5&sideLabels=B4B9C3&dates=8A8F9A&card_width=600" width="600" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Teksen42/Teksen42/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Teksen42/Teksen42/output/snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/Teksen42/Teksen42/output/snake-dark.svg" width="100%" alt="A snake eating my contribution graph" />
+  </picture>
+</p>
