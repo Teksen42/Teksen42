@@ -38,7 +38,7 @@
 ### <img src="assets/ic-courses.svg?v=2" width="28" height="28" alt="" /> Courses
 
 <p align="center">
-  <img src="assets/courses.svg?v=2" width="100%" alt="Courses. 1st semester: Imperative Programming, Theoretical Foundations of Computer Science, Problem Based Learning. 2nd semester: AAU CPH Events, Algorithms and Data Structures, Internetworking and Web Programming, Design and Evaluation of User Interfaces, Probability Theory and Linear Algebra. 3rd semester, now: Databases and Software Architecture, System Development, Object-Oriented Programming." />
+  <img src="assets/courses.svg?v=3" width="100%" alt="Courses. 1st semester: Imperative Programming, Theoretical Foundations of Computer Science, Problem Based Learning. 2nd semester: AAU CPH Events, Algorithms and Data Structures, Internetworking and Web Programming, Design and Evaluation of User Interfaces, Probability Theory and Linear Algebra. 3rd semester, now: Databases and Software Architecture, System Development, Object-Oriented Programming." />
 </p>
 
 ### <img src="assets/ic-toolbox.svg?v=2" width="28" height="28" alt="" /> Toolbox
@@ -50,7 +50,7 @@
 ### <img src="assets/ic-activity.svg?v=2" width="28" height="28" alt="" /> Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Teksen42&hide_border=true&border_radius=24&background=15171C&stroke=2A2D35&ring=8FB3F5&fire=F2B27A&currStreakNum=E9EBEF&sideNums=E9EBEF&currStreakLabel=8FB3F5&sideLabels=B4B9C3&dates=8A8F9A&card_width=600" width="600" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Teksen42&hide_border=true&border_radius=24&background=15171C&stroke=2A2D35&ring=8FB3F5&fire=F2B27A&currStreakNum=E9EBEF&sideNums=E9EBEF&currStreakLabel=8FB3F5&sideLabels=B4B9C3&dates=8A8F9A&card_width=600&hide_current_streak=true&hide_longest_streak=true" width="600" alt="Total GitHub contributions" />
 </p>
 
 <p align="center">
