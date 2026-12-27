@@ -19,7 +19,7 @@
 ### <img src="assets/ic-journey.svg?v=2" width="28" height="28" alt="" /> Journey
 
 <p align="center">
-  <img src="assets/journey.svg?v=2" width="100%" alt="Journey: Bilka Waves from 2022, Københavns Åbne Gymnasium 2025, Aalborg University Copenhagen from 2025, AAU CPH Events, Kvixa, Weft and Nabolys in 2026, the 3rd semester project, Netcompany from January 2027, and a master's in cybersecurity after 2028." />
+  <img src="assets/journey.svg?v=3" width="100%" alt="Journey: Bilka Waves from 2022, Københavns Åbne Gymnasium 2025, Aalborg University Copenhagen from 2025, AAU CPH Events, Kvixa, Nabolys, Weft and Stifinder in 2026, the 3rd semester project, Netcompany from January 2027, and a master's in cybersecurity after 2028." />
 </p>
 
 ### <img src="assets/ic-projects.svg?v=2" width="28" height="28" alt="" /> Projects
@@ -29,10 +29,11 @@
   <a href="https://github.com/Teksen42/Nabolys-showcase"><img src="assets/card-nabolys.svg?v=2" width="49%" alt="Nabolys: my own preparedness app for Android and iPhone" /></a>
   <a href="https://github.com/Teksen42/Weft"><img src="assets/card-weft.svg?v=2" width="49%" alt="Weft: one plan for work, study and training" /></a>
   <a href="https://github.com/Teksen42/aau_cph_events"><img src="assets/card-events.svg?v=2" width="49%" alt="AAU CPH Events: 2nd semester project, grade 12" /></a>
+  <a href="https://github.com/Teksen42/stifinder"><img src="assets/card-stifinder.svg?v=1" width="98.5%" alt="Stifinder: my own file explorer for Windows that finds files from a question in plain English or Danish" /></a>
 </p>
 
 <p align="center">
-  <sub>Also <a href="https://github.com/Teksen42/Superliga_SQL_Database_Project">Superliga SQL database</a> (grade 12) and <a href="https://github.com/Teksen42/websites-and-seo">websites and SEO</a> for three websites.</sub>
+  <sub><a href="https://teksen42.github.io/stifinder/">Try a Stifinder search</a> on its website. Also <a href="https://github.com/Teksen42/Superliga_SQL_Database_Project">Superliga SQL database</a> (grade 12) and <a href="https://github.com/Teksen42/websites-and-seo">websites and SEO</a> for three websites.</sub>
 </p>
 
 ### <img src="assets/ic-courses.svg?v=2" width="28" height="28" alt="" /> Courses
