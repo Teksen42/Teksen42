@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg?v=2" width="100%" alt="Yasir Lokman Teksen. Software engineering student at Aalborg University Copenhagen. Service Desk Analyst at Netcompany from January 2027." />
+  <img src="assets/hero.svg?v=3" width="100%" alt="Yasir Lokman Teksen. Software engineering student at Aalborg University Copenhagen. Service Desk Analyst at Netcompany." />
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 ### <img src="assets/ic-journey.svg?v=3" width="28" height="32" align="absmiddle" alt="" /> Journey
 
 <p align="center">
-  <img src="assets/journey.svg?v=4" width="100%" alt="Journey: Bilka Waves from 2022, Københavns Åbne Gymnasium 2025, Aalborg University Copenhagen from 2025, AAU CPH Events, Kvixa, Nabolys, Weft, Stifinder and Seekwing in 2026, the 3rd semester project, Netcompany from January 2027, and a master's in cybersecurity after 2028." />
+  <img src="assets/journey.svg?v=5" width="100%" alt="Journey: Bilka Waves from 2022, Københavns Åbne Gymnasium 2025, Aalborg University Copenhagen from 2025, AAU CPH Events, Kvixa, Nabolys, Weft, Stifinder and Seekwing in 2026, the 3rd semester project, Netcompany from January 2027, and a master's in cybersecurity after 2028." />
 </p>
 
 ### <img src="assets/ic-projects.svg?v=3" width="28" height="32" align="absmiddle" alt="" /> Projects
