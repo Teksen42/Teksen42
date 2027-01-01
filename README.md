@@ -19,12 +19,13 @@
 ### <img src="assets/ic-journey.svg?v=3" width="28" height="32" align="absmiddle" alt="" /> Journey
 
 <p align="center">
-  <img src="assets/journey.svg?v=3" width="100%" alt="Journey: Bilka Waves from 2022, Københavns Åbne Gymnasium 2025, Aalborg University Copenhagen from 2025, AAU CPH Events, Kvixa, Nabolys, Weft and Stifinder in 2026, the 3rd semester project, Netcompany from January 2027, and a master's in cybersecurity after 2028." />
+  <img src="assets/journey.svg?v=4" width="100%" alt="Journey: Bilka Waves from 2022, Københavns Åbne Gymnasium 2025, Aalborg University Copenhagen from 2025, AAU CPH Events, Kvixa, Nabolys, Weft, Stifinder and Seekwing in 2026, the 3rd semester project, Netcompany from January 2027, and a master's in cybersecurity after 2028." />
 </p>
 
 ### <img src="assets/ic-projects.svg?v=3" width="28" height="32" align="absmiddle" alt="" /> Projects
 
 <p align="center">
+  <a href="https://teksen42.github.io/seekwing/"><img src="assets/card-seekwing.svg?v=1" width="98.5%" alt="Seekwing: a drone in a simulator that searches a forest for a missing person on its own. Found 80 of 81 people on 76 flights, with one false alarm. Play a flight in the browser" /></a>
   <a href="https://github.com/Teksen42/Kvixa"><img src="assets/card-kvixa.svg?v=2" width="49%" alt="Kvixa: self-service kiosks and online ordering for takeaways, in daily use" /></a>
   <a href="https://github.com/Teksen42/Nabolys-showcase"><img src="assets/card-nabolys.svg?v=2" width="49%" alt="Nabolys: my own preparedness app for Android and iPhone" /></a>
   <a href="https://github.com/Teksen42/Weft"><img src="assets/card-weft.svg?v=2" width="49%" alt="Weft: one plan for work, study and training" /></a>
@@ -33,7 +34,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="https://teksen42.github.io/stifinder/">Try a Stifinder search</a> on its website. Also <a href="https://github.com/Teksen42/Superliga_SQL_Database_Project">Superliga SQL database</a> (grade 12) and <a href="https://github.com/Teksen42/websites-and-seo">websites and SEO</a> for three websites.</sub>
+  <sub><a href="https://github.com/Teksen42/seekwing">See the code of Seekwing</a>, or <a href="https://teksen42.github.io/stifinder/">try a Stifinder search</a> on its website. Also <a href="https://github.com/Teksen42/Superliga_SQL_Database_Project">Superliga SQL database</a> (grade 12) and <a href="https://github.com/Teksen42/websites-and-seo">websites and SEO</a> for three websites.</sub>
 </p>
 
 ### <img src="assets/ic-courses.svg?v=3" width="28" height="32" align="absmiddle" alt="" /> Courses
@@ -45,7 +46,7 @@
 ### <img src="assets/ic-toolbox.svg?v=3" width="28" height="32" align="absmiddle" alt="" /> Toolbox
 
 <p align="center">
-  <img src="assets/toolbox.svg?v=2" width="100%" alt="Toolbox. Languages: Java, TypeScript, JavaScript, C#, C, Python. Backend and data: Spring Boot, .NET, Node.js, Express, PostgreSQL, MongoDB. Frontend and design: React, HTML, CSS, Figma. Cloud and tooling: Azure, Ubuntu, nginx, GitHub Actions, Git, GitHub." />
+  <img src="assets/toolbox.svg?v=3" width="100%" alt="Toolbox. Languages: Java, TypeScript, JavaScript, C#, C, C++, Python. Backend and data: Spring Boot, .NET, Node.js, Express, PostgreSQL, MongoDB. Frontend and design: React, HTML, CSS, Figma. Vision and simulation: PyTorch, OpenCV, PX4, Gazebo. Cloud and tooling: Azure, Ubuntu, nginx, GitHub Actions, Git, GitHub." />
 </p>
 
 ### <img src="assets/ic-activity.svg?v=3" width="28" height="32" align="absmiddle" alt="" /> Activity
