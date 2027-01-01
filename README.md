@@ -29,7 +29,7 @@
   <a href="https://github.com/Teksen42/Kvixa"><img src="assets/card-kvixa.svg?v=2" width="49%" alt="Kvixa: self-service kiosks and online ordering for takeaways, in daily use" /></a>
   <a href="https://github.com/Teksen42/Nabolys-showcase"><img src="assets/card-nabolys.svg?v=2" width="49%" alt="Nabolys: my own preparedness app for Android and iPhone" /></a>
   <a href="https://github.com/Teksen42/Weft"><img src="assets/card-weft.svg?v=2" width="49%" alt="Weft: one plan for work, study and training" /></a>
-  <a href="https://github.com/Teksen42/aau_cph_events"><img src="assets/card-events.svg?v=2" width="49%" alt="AAU CPH Events: 2nd semester project, grade 12" /></a>
+  <a href="https://github.com/Teksen42/aau_cph_events"><img src="assets/card-events.svg?v=3" width="49%" alt="AAU CPH Events: 2nd semester project, grade 12" /></a>
   <a href="https://github.com/Teksen42/stifinder"><img src="assets/card-stifinder.svg?v=1" width="98.5%" alt="Stifinder: my own file explorer for Windows that finds files from a question in plain English or Danish" /></a>
 </p>
 
